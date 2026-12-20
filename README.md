@@ -88,7 +88,7 @@ Excel-Data-Analysis/
 
 ## ✍️ Author
 
-* Name: Your Name
+* Name: Sanjid Alvi
 * Role: Data Analyst
 
 ---
