@@ -19,80 +19,98 @@ The dataset used in this project represents real-world business data and may inc
 
 ---
 
-## ⚙️ Tools & Features Used
+## 🛠️ Tools & Technologies
 
-* **Microsoft Excel**
-* Pivot Tables & Pivot Charts
-* Slicers & Timelines
-* Excel formulas (SUMIFS, COUNTIFS, VLOOKUP/XLOOKUP)
-* Data cleaning and formatting
+* Microsoft Excel
+* Pivot Tables
+* Excel Formulas (SUM, IF, VLOOKUP / XLOOKUP, COUNTIF, etc.)
+* Charts & Graphs
+* Conditional Formatting
+* Data Cleaning & Formatting
 
 ---
 
-## 🔧 Data Preparation
+## 🔍 Data Preparation
 
-The following steps were performed before analysis:
+The following steps were performed to prepare the data for analysis:
 
-* Removed duplicates and handled missing values
-* Standardized data formats (dates, text, numbers)
-* Created calculated columns and helper fields
-* Organized data for pivot-based analysis
+* Removed duplicate records
+* Handled missing / blank values
+* Corrected data types (dates, numbers, text)
+* Standardized column names
+* Created calculated columns using formulas
 
 ---
 
 ## 📊 Dashboard & Analysis
 
-The Excel dashboard includes:
+An interactive Excel dashboard was created to visualize key metrics such as:
 
-* KPI cards (Total Sales, Total Customers, Key Metrics)
-* Interactive slicers for dynamic filtering
-* Trend analysis by time period
-* Product/category performance analysis
-* Customer behavior and segmentation insights
+* Total Sales / Revenue
+* Performance by category or region
+* Monthly / yearly trends
+* Top-performing products or segments
 
----
-
-## 📈 Key Insights
-
-* Identified top-performing products and categories
-* Analyzed customer purchasing behavior
-* Discovered seasonal and time-based trends
-* Compared performance across locations and segments
+The dashboard uses **Pivot Tables, Pivot Charts, and Slicers** for dynamic filtering and analysis.
 
 ---
 
-## 🚀 How to Use
+## 💡 Key Insights
 
-1. Open the Excel file (`.xlsx`)
-2. Enable editing and refresh data if required
-3. Use slicers and filters to explore insights
-4. Review charts and pivot tables for analysis
+* Identified top-performing categories and regions
+* Observed seasonal or monthly sales trends
+* Highlighted areas with low performance
+* Provided data-driven insights for business improvement
 
 ---
 
-## 📁 Project Structure (Example)
+## 📁 Project Structure
 
-```
-Excel-Data-Analysis/
-│
-├── data/
-│   └── dataset.xlsx
-│
-├── dashboard/
-│   └── excel_dashboard.xlsx
-│
+All files are in the root of this repository:
+
+```text
+excel-data-analysis/
+├── Customer Behavior Analysis.xlsx
+├── customer behavior dashboard.png
+├── PROJECT 2 REVENUE DASHBORD.xlsx
+├── Screenshot (248).png
+├── Project 1 [Employdeashboard].xlsx
+├── car market dashbord.xlsx
+├── car Screenshot (247).png
+├── Excel Analysis –
+├── Excel Analysis – README
 └── README.md
 ```
 
 ---
 
-## ✍️ Author
+## ▶️ How to Use
 
-* Name: Sanjid Alvi
-* Role: Data Analyst
+1. Download or clone this repository
+2. Open any of the `.xlsx` files listed above in Microsoft Excel
+3. Use filters and slicers to explore the dashboard
+4. Review Pivot Tables and formulas for analysis logic
 
 ---
 
-## 📜 License
+## 🎯 Skills Demonstrated
 
-This project is created for educational and portfolio demonstration purposes only.
+* Data Cleaning
+* Data Analysis
+* Dashboard Creation
+* Excel Formulas & Functions
+* Business Reporting
+
+---
+
+## 👤 Author
+
+* **Name:** Sanjid Alvi
+* **Role:** Data Analyst
+* **GitHub:** https://github.com/sanjidalvi11
+
+---
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
