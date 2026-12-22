@@ -1,0 +1,18 @@
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
