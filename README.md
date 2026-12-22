@@ -53,6 +53,20 @@ An interactive Excel dashboard was created to visualize key metrics such as:
 
 The dashboard uses **Pivot Tables, Pivot Charts, and Slicers** for dynamic filtering and analysis.
 
+### Dashboard Screenshots
+
+**Customer Behavior Dashboard**
+
+![Customer Behavior Dashboard](customer-behavior-dashboard.png)
+
+**Employee Dashboard**
+
+![Employee Dashboard](employee-dashboard.png)
+
+**Car Market Dashboard**
+
+![Car Market Dashboard](car-market-dashboard.png)
+
 ---
 
 ## 💡 Key Insights
@@ -71,14 +85,15 @@ All files are in the root of this repository:
 ```text
 excel-data-analysis/
 ├── Customer Behavior Analysis.xlsx
-├── customer behavior dashboard.png
-├── PROJECT 2 REVENUE DASHBORD.xlsx
-├── Screenshot (248).png
-├── Project 1 [Employdeashboard].xlsx
-├── car market dashbord.xlsx
-├── car Screenshot (247).png
-├── Excel Analysis –
-├── Excel Analysis – README
+├── customer-behavior-dashboard.png
+├── Project 2 Revenue Dashboard.xlsx
+├── Project 1 Employee Dashboard.xlsx
+├── employee-dashboard.png
+├── Car Market Dashboard.xlsx
+├── car-market-dashboard.png
+├── Excel Analysis.md
+├── Excel Analysis - README.md
+├── .gitignore
 └── README.md
 ```
 
