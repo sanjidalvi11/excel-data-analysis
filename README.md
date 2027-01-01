@@ -1,131 +1,45 @@
-# Excel Data Analysis Project – README
+# Excel Data Analysis
 
-## 📌 Project Overview
+My Excel practice work: cleaning data, PivotTables, formulas, charts, and simple dashboards.
 
-This project demonstrates how **Microsoft Excel** can be used for data analysis, reporting, and dashboard creation. The goal of the project is to transform raw data into clear insights using Excel’s analytical and visualization features to support business decision-making.
+## Projects in this repo
 
----
+### Customer Segmentation
 
-## 📂 Dataset Description
+![Customer Segmentation](customer-segmentation-dashboard.png)
 
-The dataset used in this project represents real-world business data and may include information such as:
+- `Customer Segmentation.xlsx`
 
-* Customers / Users
-* Products or Services
-* Sales / Transactions
-* Dates, locations, and categories
+### Data Cleaning
 
-> ⚠️ Note: The dataset is used for learning, practice, and portfolio purposes only.
+![Data Cleaning](data-cleaning-dashboard.png)
 
----
+- `Data_Cleaning_01.xlsx`
+- `Data_Cleaning_01_Final_Updated.xlsx`
 
-## 🛠️ Tools & Technologies
+### Revenue Dashboard
 
-* Microsoft Excel
-* Pivot Tables
-* Excel Formulas (SUM, IF, VLOOKUP / XLOOKUP, COUNTIF, etc.)
-* Charts & Graphs
-* Conditional Formatting
-* Data Cleaning & Formatting
+![Revenue Dashboard](revenue-dashboard.png)
 
----
+- `Revenue_Dashboard_Analysis.xlsx`
 
-## 🔍 Data Preparation
+## What I practiced
 
-The following steps were performed to prepare the data for analysis:
+- Removing duplicates and fixing blank values
+- PivotTables and PivotCharts
+- Formulas such as SUM, IF, COUNTIF, and lookup functions
+- Conditional formatting and slicers
+- Simple dashboards with KPI cards
 
-* Removed duplicate records
-* Handled missing / blank values
-* Corrected data types (dates, numbers, text)
-* Standardized column names
-* Created calculated columns using formulas
+## Notes
 
----
+- `Excel Analysis.md` — my notes on the Excel work
 
-## 📊 Dashboard & Analysis
+Download any `.xlsx` file and open it in Microsoft Excel to see the data, formulas, and dashboards.
 
-An interactive Excel dashboard was created to visualize key metrics such as:
+## Author
 
-* Total Sales / Revenue
-* Performance by category or region
-* Monthly / yearly trends
-* Top-performing products or segments
+Sanjid Alvi — Data Analyst | Power BI, Excel, SQL
 
-The dashboard uses **Pivot Tables, Pivot Charts, and Slicers** for dynamic filtering and analysis.
-
-### Dashboard Screenshots
-
-**Customer Behavior Dashboard**
-
-![Customer Behavior Dashboard](customer-behavior-dashboard.png)
-
-**Employee Dashboard**
-
-![Employee Dashboard](employee-dashboard.png)
-
-**Car Market Dashboard**
-
-![Car Market Dashboard](car-market-dashboard.png)
-
----
-
-## 💡 Key Insights
-
-* Identified top-performing categories and regions
-* Observed seasonal or monthly sales trends
-* Highlighted areas with low performance
-* Provided data-driven insights for business improvement
-
----
-
-## 📁 Project Structure
-
-All files are in the root of this repository:
-
-```text
-excel-data-analysis/
-├── Customer Behavior Analysis.xlsx
-├── customer-behavior-dashboard.png
-├── Project 2 Revenue Dashboard.xlsx
-├── Project 1 Employee Dashboard.xlsx
-├── employee-dashboard.png
-├── Car Market Dashboard.xlsx
-├── car-market-dashboard.png
-├── Excel Analysis.md
-├── Excel Analysis - README.md
-├── .gitignore
-└── README.md
-```
-
----
-
-## ▶️ How to Use
-
-1. Download or clone this repository
-2. Open any of the `.xlsx` files listed above in Microsoft Excel
-3. Use filters and slicers to explore the dashboard
-4. Review Pivot Tables and formulas for analysis logic
-
----
-
-## 🎯 Skills Demonstrated
-
-* Data Cleaning
-* Data Analysis
-* Dashboard Creation
-* Excel Formulas & Functions
-* Business Reporting
-
----
-
-## 👤 Author
-
-* **Name:** Sanjid Alvi
-* **Role:** Data Analyst
-* **GitHub:** https://github.com/sanjidalvi11
-
----
-
-## 📄 License
-
-This project is created for educational and portfolio purposes.
+- LinkedIn: https://www.linkedin.com/in/sanjid-alvi/
+- Fiverr: https://www.fiverr.com/sanjidalvi
